@@ -75,9 +75,9 @@ const Footer = () => {
                 {/* Bottom Bar */}
                 <div className="pt-8 border-t text-center text-theme-muted text-sm" style={{ borderColor: 'var(--border-color)' }}>
                     <p className="flex items-center justify-center gap-1 flex-wrap">
-                        © {currentYear} Portfolio. Made with
+                        © {currentYear} HNK TASK. Made with
                         <Heart className="w-4 h-4 text-red-500 inline" />
-                        by Your Name
+                        by Prakash Kumawat
                     </p>
                 </div>
             </div>
